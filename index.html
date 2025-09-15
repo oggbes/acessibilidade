@@ -22,12 +22,14 @@
                 <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
             </ul>  
             <div id="Acessibilidade" class="Menu-Acessibilidade">
-                <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao">Acessibilidade</button>
-                <div id="opçoes-Acessibilidade" clas="opcoes-Acessibilidade apresenta-lista"
-                  <button id="Aumentar-Fonte" class="btn btn-primary fw-bold">A+</button>
-                  <button id="Diminuir-Fonte" class="btn btn-primary fw-bold">A-</button>
-              </div> 
-            </div>        
+                <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao"
+                aria-expanded="false">Acessibilidade</button>
+                <div id="opçoes-Acessibilidade" clas="opcoes-Acessibilidade apresenta-lista">
+                  <button id="Aumentar-Fonte" class="btn btn-primary fw-bold "aria-label="Aumentar o tamanho da fonte">A+</button>  
+                  <button id="Diminuir-Fonte" class="btn btn-primary fw-bold "aria-label="Diminuir o tamanho da fonte">A-</button>
+                  <button id="Alterna-Contraste" class="btn btn-primary fw-bold "> <i class="bi bi-shadows"></i></button>
+
+            </div>         
         </nav>
        
     </header>
@@ -47,12 +49,14 @@
                 </div>
                 <img src="img/lossy-page1-640px-Os_Mutantes.tif (1).png" alt="a imagem apresesnta o grupo musical Os mutantes, são tres pessoas cantando em um microfone" title="os Mutantes - CCO Dominio Público / Acervo Arquivo Nacional" class="img-fluid img-inicio"
 
-            </div>
-        </section>
 
-        <section id="tropicalia" class="my-5 pt-6 secao-tropicalia">
-            <div class="container d-flex align-items-center ">
+        <section id="tropicalia" class="my-5 pt-6 secao-tropicalia"> tabindex="0" aria-Label="Seção explicativa sobre a tropicalia">
+            <div class="container d-flex align-items-center fundo-galeria">
                   <div class="col-5">
+                    <div class="col-4 d-flex justify-conect-center">
+                        <img src="img/image (1).png" class="rouned-pill" width="273" height="331"
+                        loading="lazy">
+
                     <h2>O que foi a Tropicália?</h2>
                     <p class="p-2">A Tropicália, também conhecida como Tropicalismo, foi um movimento cultural
                         brasileiro que surgiu na década de 1960, tendo seu auge entre 1967 e 1968. Esse movimento
@@ -64,7 +68,7 @@
         </section>
 
         <section id="galeria">
-            <h2 class="text-center pt-5">Galeria</h2>
+            <h2 class="text-center pt-5">Galeria</h2>tabindex="0" aria-label="Seleção de galeria de imagens"
             <div class="container p-3 mt-3 fundo-galeria ">
 
                 <div class="row justify-content-md-center">
@@ -127,7 +131,7 @@
         <p class="mt-3">Desenvolvido por Start by Alura. Projeto fictício sem fins comerciais.</p>
     </footer>
     <script src="script.js"></script>
-
+ <script>src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"</script>
 </body>
 
 </html>
